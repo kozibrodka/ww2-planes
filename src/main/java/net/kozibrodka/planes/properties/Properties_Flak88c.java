@@ -1,10 +1,9 @@
 package net.kozibrodka.planes.properties;
 
 import net.kozibrodka.planes.events.mod_Planes;
-import net.kozibrodka.planes.model.ModelFlak88_125;
 import net.kozibrodka.planes.model.ModelFlak88c_125;
 
-public class Properties_Flak88c extends AAGun_properties {
+public class Properties_Flak88c extends Cannon_properties {
 
     public Properties_Flak88c(){
         model = new ModelFlak88c_125();

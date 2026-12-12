@@ -3,7 +3,7 @@ package net.kozibrodka.planes.properties;
 import net.kozibrodka.planes.events.mod_Planes;
 import net.kozibrodka.planes.model.ModelFlakvierling;
 
-public class Properties_Flakvierling extends AAGun_properties {
+public class Properties_Flakvierling extends Cannon_properties {
 
     public Properties_Flakvierling(){
         model = new ModelFlakvierling();

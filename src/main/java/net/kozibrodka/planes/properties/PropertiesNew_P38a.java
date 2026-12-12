@@ -23,7 +23,7 @@ public class PropertiesNew_P38a extends Machine_properties {
         bombYOffset = 16;
         bombZOffset = 0;
         propellerX = -35;
-        propellerY = 22;
+        propellerY = -22;
         propellerZ = -39;
         hasGuns = true;
         hasBombs = true;

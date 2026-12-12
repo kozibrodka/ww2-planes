@@ -1,6 +1,25 @@
 //TODO LIST
 
-GUIPLANE Controller
-Passanger Seat Position
-Shooting including rot ROLL.
+GUIPLANE Controller - alpha implemented
+Passanger Seat Position- ogólnie passanger seat INIT etc...
+Shooting including rot ROLL. - Opanowane dla particles...
 NEw Api controls...
+GUIS - handler
+
+px - EntityRenderer, co to jest za base-edit w planesv16
+
+https://www.google.com/search?q=kodowanie+mc+beta+1.7.3+MCP%0A%0Amod+ww2+robi+jaki%C5%9B+dziwny+base+edit+w+wys%C5%82anej+klasie.+Znajd%C5%BA+gdzie+on+jest+i+czego+dotyczy&hl=pl&sxsrf=APpeQnsi9P4quRRrY_LznFhdglMLosKtTQ%3A1783353749355&aep=22&cs=1&oq=&udm=50&cinpts=CsABCr0BCPKpu9C2nYaqgwEQARgBIhDYjuWMrc12LTWJ4utP_srwMoIBIgJyZCgqQnQKLmxmZS1kdW1teTo5ZjM2MGI4ZC1iNGRlLTRkNDctOTU2OC05ZGYxNmE4NDk2MTASQgpAL2Jucy9yZC9ib3JnL3JkL2Jucy9sZW5zLWZyb250ZW5kLWFwaS9wcm9kLmxlbnMtZnJvbnRlbmQtYXBpLzE1MloECgJyZDjwjpb3hsWYA1AGagp0ZXh0L3BsYWluCsABCr0BCP-vn-DXjYjQgQEQARgBIhCkGY6glMwvX-Ek02Iab_JHMoIBIgJyZCgqQnQKLmxmZS1kdW1teTo5ZjM2MGI4ZC1iNGRlLTRkNDctOTU2OC05ZGYxNmE4NDk2MTASQgpAL2Jucy9yZC9ib3JnL3JkL2Jucy9sZW5zLWZyb250ZW5kLWFwaS9wcm9kLmxlbnMtZnJvbnRlbmQtYXBpLzE1MloECgJyZDjxjpb3hsWYA1AGagp0ZXh0L3BsYWlu&gsessionid=NAtkY9o2rELu57uT3TMm37Eri9nRvYuQrQQOrgFj1CPi5GonsjAyyw&lns_mode=cvst&vit=multi&mtid=654Ya6vtMKGlwPAPodK9gQ0&mstk=AUtExfD-ljp6olAuC2XCnx3K8fXv0DuSHDripy4Nf4B21oevKoOG-yS6OkiNGoQZPPiv_-HT03B781ocJqBNtCzFPgxh725-sKdw9EmRciZC4x66VlqTkLSUrYfIpMXV2ssZhdoKcxmC_3Qy8XyvGSXQsiSiqEct_sDr8KM4Jm8xdSo9xd9WNNW6fz1IxlgjtmmZc0rU-0dl-zYMezXVGRs6tb1mldNev1poRZcLgPf_QHSIqCmh04lUSjxDka40QRPt8w6WgyuQyJm_7g&csuir=1
+
+Klasy PlaneNEW - ekwiwalent zwykłych ale używających nowego TMT. Prawdopodobnie od tego stanu zacznę już przenosić do wspólnego workplace ww2.
+
+
+SDK-API:
+0.4.1 - old interfaces
+0.8.0 - new SdkVehicle interface
+0.8.4 - clean-up of Tank/Car interfaces + particleAPI
+0.8.5 - Removed Assets, planes will be broke
+
+
+//todo:
+Zostawiam ten workplace w obecnym stanie i przerzucam Samoloty do (vehicles czyli ww2)
+Klasy "NEW" : nazwa zostanie zmieniona na zwykłą - ale przerzucam klasy NEW

@@ -1,9 +1,9 @@
 package net.kozibrodka.planes.model;
 
-import net.kozibrodka.planes.entity.EntityAAGun;
+import net.kozibrodka.planes.entity.EntityCannon;
 import net.kozibrodka.tmt.TURBO_MODEL_125.*;
 
-public class ModelAAGun extends ModelBase {
+public class ModelCannon extends ModelBase {
     public ModelRendererTurbo[] baseModel;
     public ModelRendererTurbo[] seatModel;
     public ModelRendererTurbo[] gunModel;
@@ -13,14 +13,14 @@ public class ModelAAGun extends ModelBase {
     public int barrelY;
     public int barrelZ;
 
-    public void renderBase(float f, float f1, float f2, float f3, float f4, float f5, EntityAAGun aa) {
+    public void renderBase(float f, float f1, float f2, float f3, float f4, float f5, EntityCannon aa) {
         for(int i = 0; i < this.baseModel.length; ++i) {
             this.baseModel[i].render(f5);
         }
 
     }
 
-    public void renderGun(float f, float f1, float f2, float f3, float f4, float f5, EntityAAGun aa) {
+    public void renderGun(float f, float f1, float f2, float f3, float f4, float f5, EntityCannon aa) {
         int i;
         for(i = 0; i < this.seatModel.length; ++i) {
             this.seatModel[i].render(f5);

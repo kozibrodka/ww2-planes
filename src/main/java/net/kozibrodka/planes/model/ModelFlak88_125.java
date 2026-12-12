@@ -1,7 +1,7 @@
 package net.kozibrodka.planes.model;
 import net.kozibrodka.tmt.TURBO_MODEL_125.*;
 
-public class ModelFlak88_125 extends ModelAAGun
+public class ModelFlak88_125 extends ModelCannon
 {
     int textureX;
     int textureY;

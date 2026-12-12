@@ -2,7 +2,7 @@ package net.kozibrodka.planes.model;
 
 import net.kozibrodka.tmt.TURBO_MODEL_125.*;
 
-public class ModelBofors extends ModelAAGun
+public class ModelBofors extends ModelCannon
 {
     public ModelBofors() {
         (this.baseModel = new ModelRendererTurbo[5])[0] = new ModelRendererTurbo(this, 0, 0, 128, 64);

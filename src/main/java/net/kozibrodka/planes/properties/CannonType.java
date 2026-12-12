@@ -1,14 +1,14 @@
 package net.kozibrodka.planes.properties;
 
-import net.kozibrodka.planes.model.ModelAAGun;
+import net.kozibrodka.planes.model.ModelCannon;
 import net.modificationstation.stationapi.api.template.item.TemplateItem;
 
 import java.util.ArrayList;
 import java.util.List;
 
-public class AAGunType {
+public class CannonType {
 
-    public AAGunType(AAGun_properties klasa){
+    public CannonType(Cannon_properties klasa){
         reloadTime = klasa.reloadTime;
         recoil = klasa.recoil;
         accuracy = klasa.accuracy;
@@ -49,7 +49,7 @@ public class AAGunType {
     public int gunnerZ;
     public String shootSound;
     public String reloadSound;
-    public ModelAAGun model;
+    public ModelCannon model;
     public String texture;
     public String shortName;
     public float topViewLimit = 75.0F;

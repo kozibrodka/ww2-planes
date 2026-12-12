@@ -10,7 +10,7 @@ import net.minecraft.item.ItemStack;
 public class Properties_Camel extends Machine_properties {
     public Properties_Camel()
     {
-        name = "Camel";
+        name = "Sopwith Camel";
         shortName = "Camel";
         texture = "Camel";
         modelNew = new ModelCamel_125();

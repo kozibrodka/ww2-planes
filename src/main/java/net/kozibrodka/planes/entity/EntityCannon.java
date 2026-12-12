@@ -2,7 +2,7 @@ package net.kozibrodka.planes.entity;
 
 
 import net.kozibrodka.planes.events.mod_Planes;
-import net.kozibrodka.planes.properties.AAGunType;
+import net.kozibrodka.planes.properties.CannonType;
 import net.kozibrodka.sdk_api.events.utils.WW2Cannon;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.LivingEntity;
@@ -15,7 +15,7 @@ import net.minecraft.util.math.Box;
 import net.minecraft.util.math.Vec3d;
 import net.minecraft.world.World;
 
-public class EntityAAGun extends Entity implements WW2Cannon {
+public class EntityCannon extends Entity implements WW2Cannon {
     private int field_9394_d;
     private double field_9393_e;
     private double field_9392_f;
@@ -30,14 +30,14 @@ public class EntityAAGun extends Entity implements WW2Cannon {
     public float gunYaw;
     public float gunPitch;
     public float[] barrelRecoil;
-    public AAGunType type;
+    public CannonType type;
 //    public Entity towedByEntity;
     public ItemStack[] ammo;
     public int reloadTimer;
     public int shootTime;
     public int currentBarrel;
 
-    public EntityAAGun(World world) {
+    public EntityCannon(World world) {
         super(world);
         this.blocksSameBlockSpawning = true;
         this.setBoundingBoxSpacing(2.0F, 2.0F);
@@ -49,14 +49,14 @@ public class EntityAAGun extends Entity implements WW2Cannon {
         reloadTimer = 0;
     }
 
-    public EntityAAGun(World world, AAGunType type1, double d, double d1, double d2) {
+    public EntityCannon(World world, CannonType type1, double d, double d1, double d2) {
         this(world);
         this.type = type1;
         this.initType();
         this.setPosition(d, d1, d2);
     }
 
-    public EntityAAGun(World world, double d, double d1, double d2) {
+    public EntityCannon(World world, double d, double d1, double d2) {
         this(world);
         this.setPosition(d, d1, d2);
     }

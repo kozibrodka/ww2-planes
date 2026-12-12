@@ -44,7 +44,7 @@ public class mod_Planes {
     public static PlaneTypeNew getPlaneTypeNew(String s) {
         return (PlaneTypeNew) planeMappingNew.get(s);
     }
-    public static AAGunType getAAGunType(String s) {return (AAGunType) aaGunMapping.get(s);}
+    public static CannonType getAAGunType(String s) {return (CannonType) aaGunMapping.get(s);}
 
 
     public static boolean bulletsEnabled = true;
@@ -178,8 +178,8 @@ public class mod_Planes {
         }
 
         if(planesGlass.registerAA) {
-            new AAGunType(new Properties_Bofors());
-            new AAGunType(new Properties_Flakvierling());
+            new CannonType(new Properties_Bofors());
+            new CannonType(new Properties_Flakvierling());
 //            new AAGunType(new Properties_Flak88());
 //            new AAGunType(new Properties_Flak88a());
 //            new AAGunType(new Properties_Flak88b());
@@ -202,12 +202,12 @@ public class mod_Planes {
             planetypenew.przedmiot = (TemplateItem) new ItemPlaneNew(Identifier.of(MOD_ID, planetypenew.shortName), planetypenew.shortName).setTranslationKey(MOD_ID, planetypenew.shortName).setMaxCount(1);
         }
 
-        for (int i = 0; i < AAGunType.types.size(); i++) {
-            AAGunType antiatype = (AAGunType) AAGunType.types.get(i);
+        for (int i = 0; i < CannonType.types.size(); i++) {
+            CannonType antiatype = (CannonType) CannonType.types.get(i);
             System.out.println((new StringBuilder()).append("mod_Planes added aaGun : ").append(antiatype.shortName).toString());
 
             aaGunMapping.put(antiatype.shortName, antiatype);
-            antiatype.przedmiot = (TemplateItem) new ItemAAGun(Identifier.of(MOD_ID, antiatype.shortName), antiatype.shortName).setTranslationKey(MOD_ID, antiatype.shortName).setMaxCount(1);
+            antiatype.przedmiot = (TemplateItem) new ItemCannon(Identifier.of(MOD_ID, antiatype.shortName), antiatype.shortName).setTranslationKey(MOD_ID, antiatype.shortName).setMaxCount(1);
         }
 
     }
@@ -235,7 +235,7 @@ public class mod_Planes {
     public static void registerEntities(EntityRegister event) {
         event.register(EntityPlane.class, String.valueOf(Identifier.of(MOD_ID, "EntityPlane")));
         event.register(EntityPlaneNew.class, String.valueOf(Identifier.of(MOD_ID, "EntityPlaneNew")));
-        event.register(EntityAAGun.class, String.valueOf(Identifier.of(MOD_ID, "EntityAAGun")));
+        event.register(EntityCannon.class, String.valueOf(Identifier.of(MOD_ID, "EntityAAGun")));
         event.register(EntityAAShell.class, String.valueOf(Identifier.of(MOD_ID, "EntityAAShell")));
         event.register(SdkEntityBulletAircraft.class, String.valueOf(Identifier.of(MOD_ID, "SdkEntityBulletAircraft")));
         event.register(EntityBomb.class, String.valueOf(Identifier.of(MOD_ID, "EntityBomb")));
@@ -247,7 +247,7 @@ public class mod_Planes {
     public static void registerMobHandlers(EntityHandlerRegistryEvent event) {
         Registry.register(event.registry, MOD_ID.id("EntityPlane"), EntityPlane::new);
         Registry.register(event.registry, MOD_ID.id("EntityPlaneNew"), EntityPlaneNew::new);
-        Registry.register(event.registry, MOD_ID.id("EntityAAGun"), EntityAAGun::new);
+        Registry.register(event.registry, MOD_ID.id("EntityAAGun"), EntityCannon::new);
         Registry.register(event.registry, MOD_ID.id("EntityAAShell"), EntityAAShell::new);
         Registry.register(event.registry, MOD_ID.id("SdkEntityBulletAircraft"), SdkEntityBulletAircraft::new);
         Registry.register(event.registry, MOD_ID.id("EntityBomb"), EntityBomb::new);

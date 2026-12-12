@@ -1,10 +1,10 @@
 package net.kozibrodka.planes.properties;
 
 
-import net.kozibrodka.planes.model.ModelAAGun;
+import net.kozibrodka.planes.model.ModelCannon;
 import net.modificationstation.stationapi.api.template.item.TemplateItem;
 
-public class AAGun_properties {
+public class Cannon_properties {
 
     public int reloadTime;
     public int recoil = 5;
@@ -21,7 +21,7 @@ public class AAGun_properties {
     public int gunnerZ;
     public String shootSound;
     public String reloadSound;
-    public ModelAAGun model;
+    public ModelCannon model;
     public String texture;
     public String shortName;
     public float topViewLimit = 75.0F;

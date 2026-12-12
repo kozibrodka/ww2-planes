@@ -1,8 +1,8 @@
 package net.kozibrodka.planes.item;
 
-import net.kozibrodka.planes.entity.EntityAAGun;
+import net.kozibrodka.planes.entity.EntityCannon;
 import net.kozibrodka.planes.events.mod_Planes;
-import net.kozibrodka.planes.properties.AAGunType;
+import net.kozibrodka.planes.properties.CannonType;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.ItemStack;
 import net.minecraft.util.hit.HitResult;
@@ -13,10 +13,10 @@ import net.minecraft.world.World;
 import net.modificationstation.stationapi.api.util.Identifier;
 import net.modificationstation.stationapi.api.template.item.TemplateItem;
 
-public class ItemAAGun extends TemplateItem
+public class ItemCannon extends TemplateItem
 {
 
-    public ItemAAGun(Identifier i, String s)
+    public ItemCannon(Identifier i, String s)
     {
         super(i);
         maxCount = 1;
@@ -51,11 +51,11 @@ public class ItemAAGun extends TemplateItem
             int i = movingobjectposition.blockX;
             int j = movingobjectposition.blockY;
             int k = movingobjectposition.blockZ;
-            AAGunType aaGunType = mod_Planes.getAAGunType(aaType);
+            CannonType cannonType = mod_Planes.getAAGunType(aaType);
             if(!world.isRemote)
             {
                 int l = itemstack.getDamage();
-                world.spawnEntity(new EntityAAGun(world, aaGunType, (double)i + 0.5D, (double)j + 1.5D, (double)k + 0.5D));
+                world.spawnEntity(new EntityCannon(world, cannonType, (double)i + 0.5D, (double)j + 1.5D, (double)k + 0.5D));
             }
             itemstack.count--;
         }

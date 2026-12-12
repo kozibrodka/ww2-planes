@@ -2,7 +2,7 @@ package net.kozibrodka.planes.model;
 
 import net.kozibrodka.tmt.TURBO_MODEL_125.*;
 
-public class ModelFlakvierling extends ModelAAGun
+public class ModelFlakvierling extends ModelCannon
 {
     public ModelFlakvierling() {
         (this.baseModel = new ModelRendererTurbo[4])[0] = new ModelRendererTurbo(this, 0, 0, 128, 64);

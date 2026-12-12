@@ -2,9 +2,9 @@ tile.planeWorkbench.name=Plane Workbench
 
 item.BF109.name=BF109
 item.Biplane.name=Biplane
-item.Camel.name=Camel
-item.Fokker.name=Fokker
-item.Mustang.name=Mustang
+item.Camel.name=Sopwith Camel
+item.Fokker.name=Fokker Dr.1
+item.Mustang.name=P-51 Mustang
 item.Spitfire.name=Spitfire
 item.TwoSeaterBiplane.name=Two Seater Biplane
 item.Lancaster.name=Lancaster

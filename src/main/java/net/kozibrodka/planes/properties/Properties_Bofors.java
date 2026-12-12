@@ -3,7 +3,7 @@ package net.kozibrodka.planes.properties;
 import net.kozibrodka.planes.events.mod_Planes;
 import net.kozibrodka.planes.model.ModelBofors;
 
-public class Properties_Bofors extends AAGun_properties {
+public class Properties_Bofors extends Cannon_properties {
 
     public Properties_Bofors(){
         model = new ModelBofors();
