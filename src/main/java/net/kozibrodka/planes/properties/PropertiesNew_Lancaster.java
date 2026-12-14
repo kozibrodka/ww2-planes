@@ -6,11 +6,11 @@ import net.kozibrodka.sdk_api.events.init.ww2Parts;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 
-public class PropertiesNew_Lancaster extends Machine_properties {
+public class PropertiesNew_Lancaster extends Plane_properties {
     public PropertiesNew_Lancaster()
     {
+        longName = "Lancaster";
         name = "Lancaster";
-        shortName = "Lancaster";
         texture = "Lancaster";
         modelNew = new ModelLancaster_125();
         przedmiot = mod_Planes.Lancaster;

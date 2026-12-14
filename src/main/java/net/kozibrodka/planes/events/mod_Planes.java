@@ -196,10 +196,10 @@ public class mod_Planes {
 
         for (int i = 0; i < PlaneTypeNew.types.size(); i++) {
             PlaneTypeNew planetypenew = (PlaneTypeNew) PlaneTypeNew.types.get(i);
-            System.out.println((new StringBuilder()).append("mod_Planes added planeNew : ").append(planetypenew.shortName).toString());
+            System.out.println((new StringBuilder()).append("mod_Planes added planeNew : ").append(planetypenew.name).toString());
 
-            planeMappingNew.put(planetypenew.shortName, planetypenew);
-            planetypenew.przedmiot = (TemplateItem) new ItemPlaneNew(Identifier.of(MOD_ID, planetypenew.shortName), planetypenew.shortName).setTranslationKey(MOD_ID, planetypenew.shortName).setMaxCount(1);
+            planeMappingNew.put(planetypenew.name, planetypenew);
+            planetypenew.przedmiot = (TemplateItem) new ItemPlaneNew(Identifier.of(MOD_ID, planetypenew.name), planetypenew.name).setTranslationKey(MOD_ID, planetypenew.name).setMaxCount(1);
         }
 
         for (int i = 0; i < CannonType.types.size(); i++) {

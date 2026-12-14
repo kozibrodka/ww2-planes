@@ -1,17 +1,16 @@
 package net.kozibrodka.planes.properties;
 
 import net.kozibrodka.planes.events.mod_Planes;
-import net.kozibrodka.planes.model.ModelSpitfire;
 import net.kozibrodka.planes.model.ModelSpitfire_125;
 import net.kozibrodka.sdk_api.events.init.ww2Parts;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 
-public class Properties_Spitfire extends Machine_properties {
+public class Properties_Spitfire extends Plane_properties {
     public Properties_Spitfire()
     {
+        longName = "Spitfire";
         name = "Spitfire";
-        shortName = "Spitfire";
         texture = "Spitfire";
         modelNew = new ModelSpitfire_125();
         przedmiot = mod_Planes.Spitfire;

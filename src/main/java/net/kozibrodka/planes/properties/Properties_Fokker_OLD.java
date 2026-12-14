@@ -6,11 +6,11 @@ import net.kozibrodka.sdk_api.events.init.ww2Parts;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 
-public class Properties_Fokker_OLD extends Machine_properties {
+public class Properties_Fokker_OLD extends Plane_properties {
     public Properties_Fokker_OLD()
     {
-        name = "Fokker Dr.1";
-        shortName = "Fokker_OLD";
+        longName = "Fokker Dr.1";
+        name = "Fokker_OLD";
         texture = "Fokker";
         model = new ModelFokker();
         przedmiot = mod_Planes.Fokker_OLD;

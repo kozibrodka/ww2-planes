@@ -1,17 +1,16 @@
 package net.kozibrodka.planes.properties;
 
 import net.kozibrodka.planes.events.mod_Planes;
-import net.kozibrodka.planes.model.ModelCamel;
 import net.kozibrodka.planes.model.ModelCamel_125;
 import net.kozibrodka.sdk_api.events.init.ww2Parts;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 
-public class Properties_Camel extends Machine_properties {
+public class Properties_Camel extends Plane_properties {
     public Properties_Camel()
     {
-        name = "Sopwith Camel";
-        shortName = "Camel";
+        longName = "Sopwith Camel";
+        name = "Camel";
         texture = "Camel";
         modelNew = new ModelCamel_125();
         przedmiot = mod_Planes.Camel;

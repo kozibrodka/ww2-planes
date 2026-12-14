@@ -1,17 +1,16 @@
 package net.kozibrodka.planes.properties;
 
 import net.kozibrodka.planes.events.mod_Planes;
-import net.kozibrodka.planes.model.ModelBiplane;
 import net.kozibrodka.planes.model.ModelBiplane_125;
 import net.kozibrodka.sdk_api.events.init.ww2Parts;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 
-public class Properties_Biplane extends Machine_properties {
+public class Properties_Biplane extends Plane_properties {
     public Properties_Biplane()
     {
+        longName = "Biplane";
         name = "Biplane";
-        shortName = "Biplane";
         texture = "Biplane";
         modelNew = new ModelBiplane_125();
         przedmiot = mod_Planes.Biplane;

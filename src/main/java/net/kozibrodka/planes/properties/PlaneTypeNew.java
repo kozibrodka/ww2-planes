@@ -11,10 +11,10 @@ import java.util.List;
 
 public class PlaneTypeNew {
 
-    public PlaneTypeNew(Machine_properties klasa) {
+    public PlaneTypeNew(Plane_properties klasa) {
 
+        longName = klasa.longName;
         name = klasa.name;
-        shortName = klasa.shortName;
         przedmiot = klasa.przedmiot;
         texture = klasa.texture;
         modelNew = klasa.modelNew;
@@ -98,8 +98,8 @@ public class PlaneTypeNew {
     public int numPassengers;
     public int passengerL;
     public boolean hasGuns;
+    public String longName;
     public String name;
-    public String shortName;
     public String texture;
     public int planeHealth;
     public int planeShootDelay;

@@ -6,11 +6,11 @@ import net.kozibrodka.sdk_api.events.init.ww2Parts;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 
-public class PropertiesNew_Hurricane extends Machine_properties {
+public class PropertiesNew_Hurricane extends Plane_properties {
     public PropertiesNew_Hurricane()
     {
-        name = "Hawker Hurricane";
-        shortName = "Hurricane";
+        longName = "Hawker Hurricane";
+        name = "Hurricane";
         texture = "SkinPlaneHurricane";
         modelNew = new ModelHurricane_125();
         przedmiot = mod_Planes.planeNew_Hurricane;

@@ -6,11 +6,11 @@ import net.kozibrodka.sdk_api.events.init.ww2Parts;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 
-public class PropertiesNew_YAK5 extends Machine_properties {
+public class PropertiesNew_YAK5 extends Plane_properties {
     public PropertiesNew_YAK5()
     {
-        name = "YAK 5";
-        shortName = "YAK5";
+        longName = "YAK 5";
+        name = "YAK5";
         texture = "SkinPlaneYAK3";
         modelNew = new ModelYAK5_125();
         przedmiot = mod_Planes.planeNew_YAK5;

@@ -6,11 +6,11 @@ import net.kozibrodka.sdk_api.events.init.ww2Parts;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 
-public class PropertiesNew_SpitfireBrown extends Machine_properties {
+public class PropertiesNew_SpitfireBrown extends Plane_properties {
     public PropertiesNew_SpitfireBrown()
     {
-        name = "Supermarine Spitfire Brown Carmo";
-        shortName = "Spitfire2";
+        longName = "Supermarine Spitfire Brown Carmo";
+        name = "Spitfire2";
         texture = "SkinPlaneSpitfire2";
         modelNew = new ModelSupermarineSpitfire_125();
         przedmiot = mod_Planes.planeNew_Spitfire2;

@@ -6,11 +6,11 @@ import net.kozibrodka.sdk_api.events.init.ww2Parts;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 
-public class Properties_Camel_OLD extends Machine_properties {
+public class Properties_Camel_OLD extends Plane_properties {
     public Properties_Camel_OLD()
     {
-        name = "Camel";
-        shortName = "Camel_OLD";
+        longName = "Camel";
+        name = "Camel_OLD";
         texture = "Camel";
         model = new ModelCamel();
         przedmiot = mod_Planes.Camel_OLD;

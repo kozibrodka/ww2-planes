@@ -1,17 +1,16 @@
 package net.kozibrodka.planes.properties;
 
 import net.kozibrodka.planes.events.mod_Planes;
-import net.kozibrodka.planes.model.ModelBF109;
 import net.kozibrodka.planes.model.ModelBF109_125;
 import net.kozibrodka.sdk_api.events.init.ww2Parts;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 
-public class Properties_Mustang extends Machine_properties {
+public class Properties_Mustang extends Plane_properties {
     public Properties_Mustang()
     {
-        name = "P-51 Mustang";
-        shortName = "Mustang";
+        longName = "P-51 Mustang";
+        name = "Mustang";
         texture = "Mustang";
         modelNew = new ModelBF109_125();
         przedmiot = mod_Planes.Mustang;

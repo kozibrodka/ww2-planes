@@ -6,11 +6,11 @@ import net.kozibrodka.sdk_api.events.init.ww2Parts;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 
-public class PropertiesNew_ME262 extends Machine_properties {
+public class PropertiesNew_ME262 extends Plane_properties {
     public PropertiesNew_ME262()
     {
-        name = "Messerschmidt 262";
-        shortName = "ME262";
+        longName = "Messerschmidt 262";
+        name = "ME262";
         texture = "SkinPlaneME262";
         modelNew = new ModelME262_125();
         przedmiot = mod_Planes.planeNew_ME262;

@@ -6,11 +6,11 @@ import net.kozibrodka.sdk_api.events.init.ww2Parts;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 
-public class PropertiesNew_JU87G extends Machine_properties {
+public class PropertiesNew_JU87G extends Plane_properties {
     public PropertiesNew_JU87G()
     {
-        name = "Junkers JU 87 Gunbird";
-        shortName = "JU87G";
+        longName = "Junkers JU 87 Gunbird";
+        name = "JU87G";
         texture = "SkinPlaneJU87";
         modelNew = new ModelJU87G_125();
         przedmiot = mod_Planes.planeNew_JU87G;

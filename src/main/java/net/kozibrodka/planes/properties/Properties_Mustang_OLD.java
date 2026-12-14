@@ -6,11 +6,11 @@ import net.kozibrodka.sdk_api.events.init.ww2Parts;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 
-public class Properties_Mustang_OLD extends Machine_properties {
+public class Properties_Mustang_OLD extends Plane_properties {
     public Properties_Mustang_OLD()
     {
-        name = "P-51 Mustang";
-        shortName = "Mustang_OLD";
+        longName = "P-51 Mustang";
+        name = "Mustang_OLD";
         texture = "Mustang";
         model = new ModelBF109();
         przedmiot = mod_Planes.Mustang_OLD;

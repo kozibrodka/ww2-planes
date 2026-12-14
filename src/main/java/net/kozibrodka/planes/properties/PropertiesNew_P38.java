@@ -6,11 +6,11 @@ import net.kozibrodka.sdk_api.events.init.ww2Parts;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 
-public class PropertiesNew_P38 extends Machine_properties {
+public class PropertiesNew_P38 extends Plane_properties {
     public PropertiesNew_P38()
     {
-        name = "P-38 Lightning - Green Color";
-        shortName = "P38";
+        longName = "P-38 Lightning - Green Color";
+        name = "P38";
         texture = "SkinPlaneP38";
         modelNew = new ModelP38_125();
         przedmiot = mod_Planes.planeNew_P38;

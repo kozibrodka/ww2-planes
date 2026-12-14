@@ -1,5 +1,4 @@
 package net.kozibrodka.planes.gui;
-import net.kozibrodka.planes.entity.EntityPlane;
 import net.kozibrodka.planes.entity.EntityPlaneNew;
 import net.minecraft.client.gui.screen.ingame.HandledScreen;
 import net.minecraft.entity.player.PlayerInventory;
@@ -16,7 +15,7 @@ public class GuiPlaneNew extends HandledScreen
 
     protected void drawForeground()
     {
-        textRenderer.draw(plane.plane.name, 60, 6, 0x404040);
+        textRenderer.draw(plane.plane.longName, 60, 6, 0x404040);
         textRenderer.draw("Inventory", 8, (backgroundHeight - 96) + 2, 0x404040);
         if(plane.plane.numCargoSlots > 0)
         {

@@ -1,17 +1,16 @@
 package net.kozibrodka.planes.properties;
 
 import net.kozibrodka.planes.events.mod_Planes;
-import net.kozibrodka.planes.model.ModelFokker;
 import net.kozibrodka.planes.model.ModelFokker_125;
 import net.kozibrodka.sdk_api.events.init.ww2Parts;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 
-public class Properties_Fokker extends Machine_properties {
+public class Properties_Fokker extends Plane_properties {
     public Properties_Fokker()
     {
-        name = "Fokker Dr.1";
-        shortName = "Fokker";
+        longName = "Fokker Dr.1";
+        name = "Fokker";
         texture = "Fokker";
         modelNew = new ModelFokker_125();
         przedmiot = mod_Planes.Fokker;

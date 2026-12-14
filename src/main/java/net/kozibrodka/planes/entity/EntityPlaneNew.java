@@ -4,11 +4,8 @@ import net.fabricmc.loader.api.FabricLoader;
 import net.kozibrodka.planes.events.mod_Planes;
 import net.kozibrodka.planes.gui.GuiPlane;
 import net.kozibrodka.planes.gui.GuiPlaneNew;
-import net.kozibrodka.planes.mixin.EntityBaseAccessor;
-import net.kozibrodka.planes.properties.PlaneType;
 import net.kozibrodka.planes.properties.PlaneTypeNew;
 import net.kozibrodka.sdk_api.events.init.ItemCasingListener;
-import net.kozibrodka.sdk_api.events.init.KeyBindingListener;
 import net.kozibrodka.sdk_api.events.init.ww2Parts;
 import net.kozibrodka.sdk_api.events.utils.SdkItemGun;
 import net.kozibrodka.sdk_api.events.utils.SdkTools;
@@ -1030,7 +1027,7 @@ public class EntityPlaneNew extends Entity
         nbttagcompound.putFloat("RotationYaw", yaw);
         nbttagcompound.putInt("EngineType", engineType);
         nbttagcompound.put("Items", nbttaglist);
-        nbttagcompound.putString("Type", plane.shortName);
+        nbttagcompound.putString("Type", plane.name);
         nbttagcompound.putInt("PlaneDmg", planeDamage);
     }
 
@@ -1111,7 +1108,7 @@ public class EntityPlaneNew extends Entity
 
     public String getName()
     {
-        return plane.name;
+        return plane.longName;
     }
 
     public int getMaxCountPerStack()
@@ -1142,7 +1139,7 @@ public class EntityPlaneNew extends Entity
         {
             System.out.println("MAX: " + plane.planeHealth);
             System.out.println("DMG: " + planeDamage);
-            System.out.println("TYPE: " + plane.shortName);
+            System.out.println("TYPE: " + plane.name);
             entityplayer.swingHand();
             damage(this, 1000); ///DEBUG
             return true;

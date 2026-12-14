@@ -9,10 +9,10 @@ import java.util.List;
 
 public class PlaneType {
 
-    public PlaneType(Machine_properties klasa) {
+    public PlaneType(Plane_properties klasa) {
 
-        name = klasa.name;
-        shortName = klasa.shortName;
+        name = klasa.longName;
+        shortName = klasa.name;
         przedmiot = klasa.przedmiot;
         model = klasa.model;
         maxPropSpeed = klasa.maxPropSpeed;

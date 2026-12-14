@@ -1,12 +1,11 @@
 package net.kozibrodka.planes.properties;
 
-import net.kozibrodka.planes.events.mod_Planes;
 import net.kozibrodka.planes.model.ModelPlane;
 import net.kozibrodka.planes.model.ModelPlaneNew;
 import net.minecraft.item.ItemStack;
 import net.modificationstation.stationapi.api.template.item.TemplateItem;
 /// Plane Propeties (change name later propably...)
-public class Machine_properties {
+public class Plane_properties {
     public float maxPropSpeed;
     public float takeOffSpeed;
     public int barrelX;
@@ -21,8 +20,8 @@ public class Machine_properties {
     public int numPassengers;
     public int passengerL;
     public boolean hasGuns;
+    public String longName;
     public String name;
-    public String shortName;
     public String texture;
     public int planeHealth;
     public int planeShootDelay;

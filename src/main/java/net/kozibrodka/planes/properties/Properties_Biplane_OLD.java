@@ -6,11 +6,11 @@ import net.kozibrodka.sdk_api.events.init.ww2Parts;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 
-public class Properties_Biplane_OLD extends Machine_properties {
+public class Properties_Biplane_OLD extends Plane_properties {
     public Properties_Biplane_OLD()
     {
-        name = "Biplane";
-        shortName = "Biplane_OLD";
+        longName = "Biplane";
+        name = "Biplane_OLD";
         texture = "Biplane";
         model = new ModelBiplane();
         przedmiot = mod_Planes.Biplane_OLD;
