@@ -33,7 +33,7 @@ public class Properties_Mustang extends Plane_properties {
         numBulletSlots = 0;
         numBombSlots = 5;
         numRocketSlots = 5;
-        planeHealth = 700;
+        MAX_HEALTH = 700;
         turnLeftModifier = 4.0D;
         turnRightModifier = 4.0D;
         lookUpModifier = 2.0D;

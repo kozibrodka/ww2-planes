@@ -33,7 +33,7 @@ public class Properties_Spitfire extends Plane_properties {
         numBulletSlots = 5;
         numBombSlots = 3;
         numRocketSlots = 4;
-        planeHealth = 500;
+        MAX_HEALTH = 500;
         turnLeftModifier = 4.0D;
         turnRightModifier = 4.0D;
         lookUpModifier = 2.0D;

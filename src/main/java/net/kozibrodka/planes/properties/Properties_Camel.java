@@ -33,7 +33,7 @@ public class Properties_Camel extends Plane_properties {
         numBulletSlots = 4;
         numBombSlots = 0;
         numRocketSlots = 1;
-        planeHealth = 450;
+        MAX_HEALTH = 450;
         turnLeftModifier = 4.0D;
         turnRightModifier = 6.0D;
         lookUpModifier = 1.0D;

@@ -33,7 +33,7 @@ public class PropertiesNew_Lancaster extends Plane_properties {
         numBulletSlots = 0;
         numBombSlots = 6; //6
         numRocketSlots = 0;
-        planeHealth = 1250;
+        MAX_HEALTH = 1250;
         turnLeftModifier = 1.0D;
         turnRightModifier = 1.0D;
         lookUpModifier = 1.0D;

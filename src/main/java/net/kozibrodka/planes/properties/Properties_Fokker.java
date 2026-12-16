@@ -33,7 +33,7 @@ public class Properties_Fokker extends Plane_properties {
         numBulletSlots = 5;
         numBombSlots = 0;
         numRocketSlots = 2;
-        planeHealth = 600;
+        MAX_HEALTH = 600;
         turnLeftModifier = 4.0D;
         turnRightModifier = 4.0D;
         lookUpModifier = 1.0D;

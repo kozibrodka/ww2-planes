@@ -33,7 +33,7 @@ public class PropertiesNew_ME262 extends Plane_properties {
         numBulletSlots = 5;
         numBombSlots = 1;
         numRocketSlots = 0;
-        planeHealth = 800;
+        MAX_HEALTH = 800;
         turnLeftModifier = 2.0D;
         turnRightModifier = 2.0D;
         lookUpModifier = 2.0D;

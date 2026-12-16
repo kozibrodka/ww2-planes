@@ -37,7 +37,7 @@ public class PlaneTypeNew {
         numBulletSlots = klasa.numBulletSlots;
         numBombSlots = klasa.numBombSlots;
         numRocketSlots = klasa.numRocketSlots;
-        planeHealth = klasa.planeHealth;
+        MAX_HEALTH = klasa.MAX_HEALTH;
         turnLeftModifier = klasa.turnLeftModifier;
         turnRightModifier = klasa.turnRightModifier;
         lookUpModifier = klasa.lookUpModifier;
@@ -101,7 +101,7 @@ public class PlaneTypeNew {
     public String longName;
     public String name;
     public String texture;
-    public int planeHealth;
+    public int MAX_HEALTH;
     public int planeShootDelay;
     public int planeBombDelay;
     public double lookDownModifier;

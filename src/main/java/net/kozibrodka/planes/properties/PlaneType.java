@@ -34,7 +34,7 @@ public class PlaneType {
         numBulletSlots = klasa.numBulletSlots;
         numBombSlots = klasa.numBombSlots;
         numRocketSlots = klasa.numRocketSlots;
-        planeHealth = klasa.planeHealth;
+        planeHealth = klasa.MAX_HEALTH;
         turnLeftModifier = klasa.turnLeftModifier;
         turnRightModifier = klasa.turnRightModifier;
         lookUpModifier = klasa.lookUpModifier;

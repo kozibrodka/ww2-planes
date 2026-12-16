@@ -26,8 +26,8 @@ public class TextureListener {
         mod_Planes.panzerBomb.setTexture(Identifier.of(MOD_ID, "item/PanzerBomb"));
         mod_Planes.largeBomb.setTexture(Identifier.of(MOD_ID, "item/BigBomb"));
         mod_Planes.napalm.setTexture(Identifier.of(MOD_ID, "item/Napalm"));
-        mod_Planes.planeFuel.setTexture(Identifier.of(MOD_ID, "item/FuelCan"));
-        mod_Planes.planeBlowTorch.setTexture(Identifier.of(MOD_ID, "item/blowtorch"));
+        mod_Planes.planeFuel.setTexture(Identifier.of(MOD_ID, "item/FuelCanPlane"));
+        mod_Planes.planeBlowTorch.setTexture(Identifier.of(MOD_ID, "item/blowtorchPlane"));
         mod_Planes.itemGunAircraft.setTexture(Identifier.of(MOD_ID, "item/PlaneGun"));
         mod_Planes.itemGunAircraftRocket.setTexture(Identifier.of(MOD_ID, "item/PlaneGun"));
         mod_Planes.itemGunAircraftRocketPanzer.setTexture(Identifier.of(MOD_ID, "item/PlaneGun"));

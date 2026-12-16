@@ -33,7 +33,7 @@ public class Properties_TwoSeaterBiplane extends Plane_properties {
         numBulletSlots = 0;
         numBombSlots = 0;
         numRocketSlots = 0;
-        planeHealth = 300;
+        MAX_HEALTH = 300;
         turnLeftModifier = 4.0D;
         turnRightModifier = 4.0D;
         lookUpModifier = 1.0D;

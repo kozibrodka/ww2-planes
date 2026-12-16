@@ -250,7 +250,7 @@ public class EntityPlaneNew extends Entity
             System.out.println("PLANE DAMAGED from: " + entity + " DMG: " + i);
         }
 
-        if(planeDamage > plane.planeHealth && !world.isRemote) //oryg >600
+        if(planeDamage > plane.MAX_HEALTH && !world.isRemote) //oryg >600
         {
             markDead();
             if(mod_Planes.planesExplode && SdkTools.minecraft.options.difficulty != 0)
@@ -422,7 +422,7 @@ public class EntityPlaneNew extends Entity
         {
             d = 0.0D;
         }
-        if(planeDamage < plane.planeHealth)
+        if(planeDamage < plane.MAX_HEALTH)
         {
             if(world.isRemote)
             {
@@ -665,9 +665,9 @@ public class EntityPlaneNew extends Entity
         {
             j = 1;
         }
-        if(planeDamage > plane.planeHealth / 2)
+        if(planeDamage > plane.MAX_HEALTH / 2)
         {
-            j = (10 * planeDamage) / plane.planeHealth;
+            j = (10 * planeDamage) / plane.MAX_HEALTH;
         }
         /// P38a - zmieniłem propellerY (*-1), czyli zmieniłem znak. Chyba dla wszystkich "New" należby będzie zmienić, Nie rozumiem jak to naprawiłem ale naprawiłem.
         float mathRolRoll = -rotationRoll;
@@ -689,14 +689,14 @@ public class EntityPlaneNew extends Entity
             double ad = (x + random.nextDouble() * 1.5D) - 0.75D;
             double ad1 = ((y + random.nextDouble() - 0.5D)) + 0.25D;
             double ad2 = (z + random.nextDouble() - 0.5D);
-            if(planeDamage > (4 * plane.planeHealth) / 5)
+            if(planeDamage > (4 * plane.MAX_HEALTH) / 5)
             {
                 world.addParticle("largesmoke", x + d7, y + d8, z + d9, velocityX, velocityY, velocityZ);
             } else
             {
                 world.addParticle("smoke", x + d7, y + d8, z + d9, velocityX, velocityY, velocityZ);
             }
-            if(planeDamage > (4.5 * plane.planeHealth) / 5)
+            if(planeDamage > (4.5 * plane.MAX_HEALTH) / 5)
             {
                 if(Math.random() < 0.2D) {
                     world.addParticle("flame", ad, ad1, ad2, velocityX, velocityY, velocityZ);
@@ -752,7 +752,7 @@ public class EntityPlaneNew extends Entity
         {
             planeFuel--;
         }
-        if(planeDamage > (4.5 * plane.planeHealth) / 5 && random.nextInt(30) == 0) //samoniszczenie
+        if(planeDamage > (4.5 * plane.MAX_HEALTH) / 5 && random.nextInt(30) == 0) //samoniszczenie
         {
             damage(this, 1);
         }
@@ -850,7 +850,7 @@ public class EntityPlaneNew extends Entity
         {
             setPosition(x, plane.maxHeight, z);
         }
-        if((double)planeDamage >= (double)plane.planeHealth * 0.80000000000000004D)
+        if((double)planeDamage >= (double)plane.MAX_HEALTH * 0.80000000000000004D)
         {
             propellerSpeed -= 0.01D;
         }
@@ -883,7 +883,7 @@ public class EntityPlaneNew extends Entity
         }
         if((onGround || hasCollided) && Math.sqrt(velocityX * velocityX + velocityY * velocityY + velocityZ * velocityZ) > EXPLOSION_MIN && (pitch > 30F || rotationRoll > 30F || rotationRoll < -30F || horizontalCollision))
         {
-            damage(null, plane.planeHealth);
+            damage(null, plane.MAX_HEALTH);
         }
         if(!world.isRemote)
         {
@@ -1137,7 +1137,7 @@ public class EntityPlaneNew extends Entity
     {
         if(entityplayer.getHand() != null && entityplayer.getHand().itemId == ItemCasingListener.itemWrenchGold.id)
         {
-            System.out.println("MAX: " + plane.planeHealth);
+            System.out.println("MAX: " + plane.MAX_HEALTH);
             System.out.println("DMG: " + planeDamage);
             System.out.println("TYPE: " + plane.name);
             entityplayer.swingHand();
@@ -1146,7 +1146,7 @@ public class EntityPlaneNew extends Entity
         }
         if(entityplayer.getHand() != null && entityplayer.getHand().itemId == mod_Planes.planeBlowTorch.id)
         {
-            if(planeDamage < plane.planeHealth && planeDamage > 0)
+            if(planeDamage < plane.MAX_HEALTH && planeDamage > 0)
             {
                 world.playSound(this, "planes:blowtorch", 1.0F, (random.nextFloat() - random.nextFloat()) * 0.2F + 1.0F);
                 planeDamage = Math.max(planeDamage - 12, 0);

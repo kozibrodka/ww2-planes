@@ -23,7 +23,7 @@ public class Plane_properties {
     public String longName;
     public String name;
     public String texture;
-    public int planeHealth;
+    public int MAX_HEALTH;
     public int planeShootDelay;
     public int planeBombDelay;
     public double lookDownModifier;

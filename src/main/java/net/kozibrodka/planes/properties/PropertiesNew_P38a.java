@@ -33,7 +33,7 @@ public class PropertiesNew_P38a extends Plane_properties {
         numBulletSlots = 5;
         numBombSlots = 2;
         numRocketSlots = 0;
-        planeHealth = 700;
+        MAX_HEALTH = 700;
         turnLeftModifier = 2.0D;
         turnRightModifier = 2.0D;
         lookUpModifier = 2.0D;

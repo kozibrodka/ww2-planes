@@ -33,7 +33,7 @@ public class Properties_BF109_OLD extends Plane_properties {
         numBulletSlots = 5;
         numBombSlots = 2;
         numRocketSlots = 1;
-        planeHealth = 500;
+        MAX_HEALTH = 500;
         turnLeftModifier = 4.0D;
         turnRightModifier = 4.0D;
         lookUpModifier = 2.0D;

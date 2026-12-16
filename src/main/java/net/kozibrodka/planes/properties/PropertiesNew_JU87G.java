@@ -33,7 +33,7 @@ public class PropertiesNew_JU87G extends Plane_properties {
         numBulletSlots = 5;
         numBombSlots = 0;
         numRocketSlots = 0;
-        planeHealth = 1800;
+        MAX_HEALTH = 1800;
         turnLeftModifier = 2.0D;
         turnRightModifier = 2.0D;
         lookUpModifier = 2.0D;
